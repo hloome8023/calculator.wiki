@@ -19,3 +19,7 @@
 9-These are all the numbers that can be used, including the comma.
 
 10-Here the numbers and results show you.
+
+If you need any help, contact me via email, thank you .
+
+[loome8023@gmail.com](mailto:loome8023@gmail.com)
