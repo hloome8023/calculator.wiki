@@ -1,4 +1,6 @@
-## ![image](https://github.com/hloome8023/calculator/assets/143805211/af09a3f0-8504-40ee-97c7-fab218701c44)
+### 2-Task‐orinted Documentation
+
+![image](https://github.com/hloome8023/calculator/assets/143805211/af09a3f0-8504-40ee-97c7-fab218701c44)
 
 1-This process is ÷ to divide numbers. First, you put a number, then ÷, and then we put another number.                      
 
