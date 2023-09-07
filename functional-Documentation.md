@@ -12,4 +12,9 @@
                                                                                           
 
 Explanatory video# 
-https://www.youtube.com/watch?v=HZKI5xI6Mu0
+<div align="left">
+<a href="https://www.youtube.com/watch?v=HZKI5xI6Mu0">
+<img src="https://www.youtube.com/watch?v=HZKI5xI6Mu0/0.jpg" style="width:100%;">
+</a> </div>
+
+
