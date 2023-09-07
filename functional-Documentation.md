@@ -11,7 +11,7 @@
 |       +       |  You put a number, then this process, then another number to add them      |
                                                                                           
 
-Explanatory video# 
+Explanatory video
 <div align="left">
 <a href="https://www.youtube.com/watch?v=HZKI5xI6Mu0">
 <img src="https://www.youtube.com/watch?v=HZKI5xI6Mu0/0.jpg" style="width:100%;">
