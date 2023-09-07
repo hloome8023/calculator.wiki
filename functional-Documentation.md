@@ -9,6 +9,17 @@
 |       *       |   You put a number, then this process, then another number to multiply them|
 |       -       |  You put a number, then this process, then another number to subtract them |
 |       +       |  You put a number, then this process, then another number to add them      |
+|       =       |  After adding the two numbers, press = to display the result               |
+|       %       |  A percentage of any number you put in                                     |
+|      -\+      |  If you want a positive or negative number                                 |
+|       AC      |  To delete all previously used numbers                                     |
+|      0-9      |  All the numbers you can use                                               |
+ 
+
+
+
+ 
+
                                                                                           
 
 # Explanatory video
