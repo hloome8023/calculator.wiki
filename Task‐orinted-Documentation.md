@@ -24,4 +24,4 @@
 
 If you need any help, contact me via email, thank you .
 
-[loome8023@gmail.com](mailto:loome8023@gmail.com)
+[If you need any help, contact me via email, thank you .](mailto:loome8023@gmail.com)
