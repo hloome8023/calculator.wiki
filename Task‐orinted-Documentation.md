@@ -1,4 +1,4 @@
-### 2-Task‐orinted Documentation
+### A calculator is a tool we use to do simple operations with numbers
 
 ![image](https://github.com/hloome8023/calculator/assets/143805211/af09a3f0-8504-40ee-97c7-fab218701c44)
 
