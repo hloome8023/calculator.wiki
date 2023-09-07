@@ -22,6 +22,5 @@
 
 10-Here the numbers and results show you.
 
-If you need any help, contact me via email, thank you .
 
 [If you need any help, contact me via email, thank you .](mailto:loome8023@gmail.com)
